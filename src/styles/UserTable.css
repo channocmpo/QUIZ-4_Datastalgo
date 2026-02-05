@@ -1,0 +1,67 @@
+.user-table-wrapper {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.user-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.user-table thead th {
+    padding: 1.2rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    border-bottom: 3px solid #5568d3;
+}
+
+.user-table tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.user-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.user-table tbody tr.user-row {
+    cursor: default;
+}
+
+.user-table tbody td {
+    padding: 1.2rem;
+    color: #333;
+}
+
+.user-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Role badge styling */
+.user-table td span {
+    display: inline-block;
+    text-align: center;
+    min-width: 80px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .user-table thead th {
+        padding: 0.8rem;
+        font-size: 0.85rem;
+    }
+
+    .user-table tbody td {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+}

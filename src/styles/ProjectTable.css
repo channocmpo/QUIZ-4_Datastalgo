@@ -1,0 +1,193 @@
+.project-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.project-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.project-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.project-table thead th {
+  padding: 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  border-bottom: 3px solid #5568d3;
+}
+
+.project-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.project-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.project-table tbody tr.project-row {
+  cursor: pointer;
+}
+
+.project-table tbody tr.project-row:active {
+  background-color: #f0f0f0;
+}
+
+.project-table tbody td {
+  padding: 1.2rem;
+  color: #333;
+}
+
+.expand-col {
+  width: 60px;
+  text-align: center;
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  color: #667eea;
+}
+
+.expand-btn span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.expand-btn.expanded span {
+  transform: rotate(90deg);
+}
+
+.project-name {
+  max-width: 300px;
+}
+
+.name-container strong {
+  display: block;
+  font-size: 1.05rem;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.description {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #888;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  min-width: 100px;
+}
+
+.manager-name {
+  font-weight: 500;
+}
+
+.team-size {
+  text-align: center;
+  color: #666;
+}
+
+.progress-col {
+  min-width: 120px;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  min-width: 80px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+  min-width: 35px;
+  text-align: right;
+}
+
+.end-date {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1200px) {
+  .project-table thead,
+  .project-table td {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .description {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .project-table-wrapper {
+    font-size: 0.85rem;
+  }
+
+  .project-table thead th {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .project-table tbody td {
+    padding: 0.75rem 0.5rem;
+  }
+
+  .project-name {
+    max-width: 200px;
+  }
+
+  .status-badge {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.75rem;
+    min-width: 80px;
+  }
+
+  .progress-bar {
+    min-width: 60px;
+  }
+}

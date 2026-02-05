@@ -1,0 +1,212 @@
+.accordion-row {
+  background-color: #fafafa;
+}
+
+.accordion-row td {
+  padding: 0 !important;
+  border: none !important;
+}
+
+.accordion-content {
+  padding: 2rem;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.accordion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.accordion-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.accordion-section h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.accordion-section p {
+  margin: 0.75rem 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.accordion-section strong {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.team-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0 0;
+}
+
+.team-list li {
+  padding: 0.5rem 0.75rem;
+  background-color: #f0f4ff;
+  margin: 0.5rem 0;
+  border-radius: 4px;
+  color: #555;
+  border-left: 3px solid #667eea;
+  transition: transform 0.2s ease;
+}
+
+.team-list li:hover {
+  transform: translateX(5px);
+  background-color: #e8ecff;
+}
+
+/* Status badge styling in accordion */
+.accordion-section .status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+}
+
+/* Progress bar in accordion */
+.progress-bar.large {
+  height: 12px;
+  margin: 1rem 0;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: #667eea;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #5568d3;
+}
+
+.btn-secondary {
+  background-color: #48bb78;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #38a169;
+}
+
+.btn-warning {
+  background-color: #ed8936;
+  color: white;
+}
+
+.btn-warning:hover {
+  background-color: #dd6b20;
+}
+
+.btn-danger {
+  background-color: #f56565;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #e53e3e;
+}
+
+/* Section specific styling */
+.admin-actions {
+  border-left-color: #f56565;
+  background-color: #fff5f5;
+}
+
+.admin-actions h3 {
+  color: #c53030;
+}
+
+.manager-actions {
+  border-left-color: #ed8936;
+  background-color: #fffaf0;
+}
+
+.manager-actions h3 {
+  color: #c05621;
+}
+
+.user-actions {
+  border-left-color: #48bb78;
+  background-color: #f0fff4;
+}
+
+.user-actions h3 {
+  color: #22543d;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .accordion-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .accordion-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .accordion-section {
+    padding: 1rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
